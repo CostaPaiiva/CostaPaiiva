@@ -14,12 +14,12 @@ Data Engineer focused on designing batch, streaming, and cloud lakehouse archite
 
 | Project | Focus | Key Controls & Stack |
 | --- | --- | --- |
-| [cloud-datalake-sentinel](https://github.com/CostaPaiiva/Software-Projects-Portfolio/tree/main/cloud-datalake-sentinel) | AWS Data Lakehouse, Cloud Security & SQL SIEM Detection | Terraform (KMS CMK, S3 SSE-KMS, BPA, TLS), STS + Secrets Manager, Pydantic, SHA-256 idempotency, Docker non-root (`UID 10001`), Trivy, CloudTrail attack simulator, PostgreSQL 16 read-only SIEM role |
-| [crypto-stream-lakehouse](https://github.com/CostaPaiiva/Portfolio-showcase/tree/main/crypto-stream-lakehouse) | Real-Time Streaming Lakehouse & Defense in Depth | Binance WebSocket, Redpanda (Kafka API), MinIO (Parquet/Snappy, append-only IAM), PostgreSQL 16 (OHLCV/VWAP, RBAC), Pydantic + DLQ/Quarantine, hardened Docker, GitHub Actions (Ruff, Pytest, Bandit, Gitleaks, Trivy) |
-| [urbanflow-aws-lakehouse](https://github.com/CostaPaiiva/Portfolio-showcase/tree/main/urbanflow-aws-lakehouse) *(In Progress)* | AWS Medallion Lakehouse (LocalStack) & IaC Security | Terraform (KMS CMK, S3 Bucket Keys, Kinesis, SQS DLQ, CloudWatch Logs), least-privilege IAM with `sts:ExternalId`, Checkov SAST, Pydantic v2, Citi Bike NYC & Open-Meteo ingestion, non-root Docker |
-| [CineLake-AI](https://github.com/CostaPaiiva/Portfolio-showcase/tree/main/CineLake-AI) | End-to-End Data Platform, Streaming, Analytics & RAG/MCP | Apache Kafka + DLQ, MinIO Parquet, PostgreSQL + `pgvector`, dbt, Great Expectations, SQLFluff, MLflow, FastAPI, Redis, Prometheus, Grafana, Terraform, Nginx/TLS, CI/CD (Mypy, pip-audit, Trivy) |
+| [cloud-datalake-sentinel](https://github.com/CostaPaiiva/Software-Projects-Portfolio/tree/main/cloud-datalake-sentinel) | AWS Data Lakehouse & SQL SIEM Detection | Terraform (KMS CMK, S3 SSE-KMS, TLS), STS + Secrets Manager, Pydantic, non-root Docker, Trivy, CloudTrail simulator, read-only SIEM role |
+| [crypto-stream-lakehouse](https://github.com/CostaPaiiva/Portfolio-showcase/tree/main/crypto-stream-lakehouse) | Real-Time Streaming Lakehouse & Defense in Depth | Redpanda, MinIO Parquet (append-only IAM), PostgreSQL 16 (RBAC), Pydantic + DLQ, hardened Docker, GitHub Actions (Bandit, Gitleaks, Trivy) |
+| [urbanflow-aws-lakehouse](https://github.com/CostaPaiiva/Portfolio-showcase/tree/main/urbanflow-aws-lakehouse) *(In Progress)* | AWS Medallion Lakehouse (LocalStack) & IaC Security | Terraform (KMS CMK, S3 Bucket Keys, Kinesis, SQS DLQ), IAM `sts:ExternalId`, Checkov SAST, Pydantic v2, non-root Docker |
+| [CineLake-AI](https://github.com/CostaPaiiva/Portfolio-showcase/tree/main/CineLake-AI) | End-to-End Data Platform, Streaming & RAG/MCP | Kafka + DLQ, MinIO Parquet, PostgreSQL `pgvector`, dbt, Great Expectations, MLflow, FastAPI, Redis, Terraform, CI/CD (Mypy, Trivy) |
 
-**Portfolio Hubs:** [Portfolio-showcase](https://github.com/CostaPaiiva/Portfolio-showcase) · [Data-Engineering-Portfolio](https://github.com/CostaPaiiva/Data-Engineering-Portfolio) · [Data-Science-Portfolio](https://github.com/CostaPaiiva/Data-Science-Portfolio) · [Software-Projects-Portfolio](https://github.com/CostaPaiiva/Software-Projects-Portfolio)
+**Portfolio Hubs:** [Portfolio-Showcase](https://github.com/CostaPaiiva/Portfolio-showcase) · [Data-Engineering-Portfolio](https://github.com/CostaPaiiva/Data-Engineering-Portfolio) · [Data-Science-Portfolio](https://github.com/CostaPaiiva/Data-Science-Portfolio) · [Software-Projects-Portfolio](https://github.com/CostaPaiiva/Software-Projects-Portfolio)
 
 ## Technical Stack
 
